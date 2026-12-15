@@ -1,0 +1,115 @@
+{
+  "hero": {
+    "eyebrow": "Matrimonial Profile",
+    "name": "Abilash Thomas",
+    "summary": "“Although my memory’s fading, I remember two things very clearly: I am a great sinner and Christ is a great Saviour.” — John Newton",
+    "contact": [
+      {
+        "label": "Dad · +91 94951 12552",
+        "href": "tel:+919495112552"
+      },
+      {
+        "label": "linkedin.com/in/abilashgt",
+        "href": "https://www.linkedin.com/in/abilashgt",
+        "external": true
+      }
+    ]
+  },
+  "showDate": true,
+  "dateOfBirth": "1988-03-25",
+  "details": [
+    {
+      "label": "Year of birth",
+      "value": "1988"
+    },
+    {
+      "label": "Age",
+      "type": "age"
+    },
+    {
+      "label": "Marital status",
+      "value": "Never married"
+    },
+    {
+      "label": "Height",
+      "value": "5′7″"
+    },
+    {
+      "label": "Native place",
+      "value": "Maramon, Kerala"
+    },
+    {
+      "label": "Current location",
+      "value": "Kochi, India"
+    }
+  ],
+  "career": [
+    {
+      "title": "Software Engineer",
+      "lines": [
+        "Company: TCS, Kochi",
+        "Locations: California, USA; Kochi, Kerala, India"
+      ]
+    },
+    {
+      "title": "Mahatma Gandhi University",
+      "lines": [
+        "B.Tech, Computer Science and Engineering",
+        "2006–2010 · Kerala, India"
+      ]
+    }
+  ],
+  "faithAndChurch": [
+    {
+      "title": "Church",
+      "lines": [
+        "Creekside Bible Church (California), transitioning to Grace City Church (Kochi)",
+        "Denomination / subgroup: Reformed Baptist (Born again)",
+        "Ministries: Evangelism, Projector/Slides, Setup and Tear Down, Children’s Ministry (occasional helper)"
+      ]
+    },
+    {
+      "title": "Faith",
+      "lines": [
+        "Came to faith in 2006 through a Pentecostal/Charismatic-type church; baptized in 2007",
+        "Became a Calvinist around 2013",
+        "Started my journey into serious theology and Bible exegesis in 2021 (during COVID-19)",
+        "Became a cessationist in 2022",
+        "Passionate about studying theology, apologetics, evangelism, and serving the local church",
+        "Favourite preachers: John MacArthur, Abner Chou, John Piper, RC Sproul"
+      ]
+    }
+  ],
+  "familySummary": "The family consists of parents and one brother.",
+  "familyProfile": [
+    {
+      "title": "Father",
+      "lines": [
+        "George Thomas — Retired Businessman"
+      ]
+    },
+    {
+      "title": "Mother",
+      "lines": [
+        "Susan Thomas — Homemaker"
+      ]
+    },
+    {
+      "title": "Brother (only sibling)",
+      "lines": [
+        "Software engineer in Bangalore"
+      ]
+    }
+  ],
+  "family": [
+    "Conservative and traditional; believes in traditional family structure",
+    "Rejects modern feminism",
+    "Complementarian view of marriage, informed by John Piper and Wayne Grudem"
+  ],
+  "lookingFor": [
+    "A born-again Christian who takes the faith seriously",
+    "Loves family and would love to build a Christ-centered home",
+    "Loves children and would love to have children",
+    "Willingness to grow together in serving God and serving His church"
+  ]
+}

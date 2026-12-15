@@ -87,6 +87,10 @@
         transition: transform 0.15s ease, border-color 0.15s ease, box-shadow 0.15s ease;
       }
 
+      .action[hidden] {
+        display: none !important;
+      }
+
       .action:hover {
         border-color: #b8c6d3;
         box-shadow: 0 8px 18px rgba(16, 24, 40, 0.06);
@@ -205,6 +209,13 @@
               <span class="action__meta">Download Resume</span>
             </span>
             <span class="action__cta">Export PDF</span>
+          </a>
+          <a class="action" href="matrimonial/index.html" hidden>
+            <span class="action__left">
+              <span class="action__label">Matrimonial Profile</span>
+              <span class="action__meta">View the Indian matrimonial profile draft</span>
+            </span>
+            <span class="action__cta" style="background:#9b3f42;">View</span>
           </a>
         </div>
 
